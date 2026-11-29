@@ -23,7 +23,7 @@ $ echo "Authorized targets only. No exceptions." >> /etc/rules.conf
 ## `$ cat tryhackme.php`
 
 <div align="left">
-  <a href="https://tryhackme.com/p/sirivarshank">
+  <a href="https://tryhackme.com/p/Kyozen0ps">
     <img src="https://img.shields.io/badge/TryHackMe-0d1117?style=for-the-badge&logo=tryhackme&logoColor=4AF0C4&labelColor=0d1117" />
   </a>
 </div>
